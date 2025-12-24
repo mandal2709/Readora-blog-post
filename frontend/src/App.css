@@ -1,0 +1,29 @@
+.heroHeading {  
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.heroContent {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.chooseSection {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.writers {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.readers {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.createBlogBtn {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.createBlogContainer {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
